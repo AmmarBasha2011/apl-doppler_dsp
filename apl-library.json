@@ -1,0 +1,20 @@
+{
+  "name": "doppler_dsp",
+  "package": "doppler-dsp",
+  "version": "1.0.0",
+  "title": "مكتبة doppler_dsp — مكتبة doppler للغة APL للغة APL",
+  "description": "مكتبة doppler للغة APL. كلمات عربية للغة APL تلف حزمة doppler.",
+  "entry": "doppler_dsp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "doppler-dsp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "doppler_dsp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-doppler_dsp"
+}
